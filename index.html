@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AEON · 纪元 — The Future Has Already Begun | 未来已经开始</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="AEON · 纪元 — the operating interface of humanity's first interstellar civilization. A living digital universe of intelligence, privacy, quantum technology and interstellar connectivity. 人类首个星际文明的操作界面。">
+<meta name="keywords" content="AEON, interstellar civilization, future, quantum computing, digital consciousness, Dyson sphere, sci-fi, post-human, 星际文明, 未来, 量子计算">
+<meta name="author" content="Gewenbo">
+<link rel="canonical" href="https://the-future-has-begun.psyverse.fun/">
+<link rel="alternate" hreflang="en" href="https://the-future-has-begun.psyverse.fun/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-future-has-begun.psyverse.fun/">
+<link rel="alternate" hreflang="x-default" href="https://the-future-has-begun.psyverse.fun/">
+<meta property="og:title" content="AEON · 纪元 — The Future Has Already Begun">
+<meta property="og:description" content="A living digital universe. The operating interface of humanity's first interstellar civilization.">
+<meta property="og:url" content="https://the-future-has-begun.psyverse.fun/">
+<meta property="og:site_name" content="Psyverse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AEON · 纪元 — The Future Has Already Begun">
+<meta name="twitter:description" content="The operating interface of humanity's first interstellar civilization.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#02040A">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "AEON · 纪元 — The Future Has Already Begun",
+  "description": "The operating interface of humanity's first interstellar civilization. A living digital universe of intelligence, privacy, quantum technology and interstellar connectivity.",
+  "url": "https://the-future-has-begun.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+<!-- /SEO · GEO -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2302040A'/><circle cx='16' cy='16' r='9' fill='none' stroke='%2300D4FF' stroke-width='1.4'/><circle cx='16' cy='16' r='3.4' fill='%237B61FF'/><circle cx='16' cy='16' r='9' fill='none' stroke='%2300FFF7' stroke-width='0.6' opacity='0.5' transform='rotate(35 16 16) scale(1 0.4)' style='transform-origin:16px 16px'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --space:#02040A;
+  --space-2:#05071466;
+  --qblue:#00D4FF;
+  --npurple:#7B61FF;
+  --pcyan:#00FFF7;
+  --ewhite:#F5F8FF;
+  --gold:#FFC857;
+  --pink:#FF5DA2;
+  --emerald:#2BE6A8;
+  --hyper:#3A7BFF;
+  --ink:#9fb3d4;
+  --ink-dim:#6b7f9e;
+  --line:rgba(0,212,255,0.14);
+  --glass:rgba(8,14,30,0.55);
+  --glass-2:rgba(10,18,38,0.72);
+  --font-display:'Space Grotesk',-apple-system,sans-serif;
+  --font-brand:'Orbitron',sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+  --font-cn:'Noto Sans SC',sans-serif;
+  --font-cn-serif:'Noto Serif SC',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+html{scroll-behavior:smooth}
+body{
+  background:var(--space);
+  color:var(--ewhite);
+  font-family:var(--font-display);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+html[data-lang="zh"] body{font-family:var(--font-cn)}
+
+/* ---- bilingual toggle ---- */
+.zh{display:none}
+.en{display:inline}
+html[data-lang="zh"] .zh{display:inline}
+html[data-lang="zh"] .en{display:none}
+html[data-lang="zh"] .blk.en{display:none}
+.blk{display:block}
+html[data-lang="en"] .zh.blk{display:none}
+html[data-lang="zh"] .en.blk{display:none}
+html[data-lang="zh"] .zh.blk{display:block}
+
+/* ---- canvas layers ---- */
+#cosmos{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+#warp{position:fixed;inset:0;width:100%;height:100%;z-index:90;pointer-events:none;opacity:0;transition:opacity .25s}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(140% 100% at 50% 0%, transparent 40%, rgba(2,4,10,0.55) 100%),
+             radial-gradient(120% 90% at 50% 110%, rgba(2,4,10,0.85) 0%, transparent 55%);
+}
+.scanlines{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.4;mix-blend-mode:overlay;
+  background:repeating-linear-gradient(0deg,rgba(0,212,255,0.04) 0 1px,transparent 1px 3px)}
+
+/* ---- loader ---- */
+#loader{position:fixed;inset:0;z-index:200;background:var(--space);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:26px;transition:opacity .8s ease, visibility .8s}
+#loader.gone{opacity:0;visibility:hidden}
+#loader canvas{position:absolute;inset:0;width:100%;height:100%}
+.loader-core{position:relative;z-index:2;text-align:center}
+.loader-glyph{font-family:var(--font-brand);font-weight:900;font-size:clamp(40px,9vw,82px);
+  letter-spacing:.18em;color:var(--ewhite);
+  text-shadow:0 0 26px rgba(0,212,255,.7),0 0 60px rgba(123,97,255,.5)}
+.loader-sub{font-family:var(--font-mono);font-size:12px;letter-spacing:.42em;color:var(--qblue);
+  margin-top:14px;text-transform:uppercase}
+.loader-bar{position:relative;z-index:2;width:min(320px,70vw);height:2px;background:rgba(255,255,255,.08);
+  margin-top:8px;overflow:hidden;border-radius:2px}
+.loader-bar i{position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--npurple),var(--qblue),var(--pcyan));
+  box-shadow:0 0 16px var(--qblue);animation:load 2.4s ease forwards}
+@keyframes load{to{width:100%}}
+.loader-status{position:relative;z-index:2;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.25em;
+  color:var(--ink-dim);min-height:14px}
+
+/* ---- top command bar ---- */
+header.hud{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;
+  justify-content:space-between;gap:16px;padding:14px clamp(16px,3vw,38px);
+  background:linear-gradient(180deg,rgba(2,4,10,.92),rgba(2,4,10,.35) 70%,transparent);
+  backdrop-filter:blur(8px)}
+.brand{display:flex;align-items:center;gap:12px;cursor:pointer;user-select:none}
+.brand .mark{width:34px;height:34px;flex:0 0 auto;position:relative}
+.brand .mark svg{width:100%;height:100%;filter:drop-shadow(0 0 8px rgba(0,212,255,.8))}
+.brand .name{font-family:var(--font-brand);font-weight:700;letter-spacing:.22em;font-size:16px;
+  background:linear-gradient(90deg,var(--ewhite),var(--qblue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .name small{display:block;font-family:var(--font-mono);font-weight:400;font-size:9px;letter-spacing:.4em;
+  color:var(--ink-dim);-webkit-text-fill-color:var(--ink-dim);margin-top:2px}
+
+nav.warp-nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap;justify-content:center}
+nav.warp-nav button{background:transparent;border:1px solid transparent;color:var(--ink);
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  padding:7px 12px;border-radius:8px;cursor:pointer;transition:.25s;position:relative}
+html[data-lang="zh"] nav.warp-nav button{font-family:var(--font-cn);letter-spacing:.08em;font-size:12.5px}
+nav.warp-nav button:hover{color:var(--ewhite);border-color:var(--line);background:rgba(0,212,255,.06)}
+nav.warp-nav button.active{color:var(--pcyan);border-color:rgba(0,255,247,.35);
+  background:rgba(0,255,247,.08);box-shadow:0 0 18px rgba(0,255,247,.18) inset}
+nav.warp-nav button.active::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:1px;
+  background:var(--pcyan);box-shadow:0 0 8px var(--pcyan)}
+
+.hud-right{display:flex;align-items:center;gap:10px}
+.lang-toggle{display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(0,0,0,.3)}
+.lang-toggle button{background:transparent;border:0;color:var(--ink-dim);font-family:var(--font-mono);
+  font-size:11px;letter-spacing:.1em;padding:6px 12px;cursor:pointer;transition:.25s}
+.lang-toggle button.on{background:linear-gradient(90deg,var(--npurple),var(--qblue));color:#fff;
+  box-shadow:0 0 14px rgba(0,212,255,.4)}
+.menu-btn{display:none}
+
+/* ---- views ---- */
+main{position:relative;z-index:10}
+.view{display:none;min-height:100vh;padding:108px clamp(18px,5vw,80px) 120px;position:relative}
+.view.active{display:block;animation:viewIn .9s cubic-bezier(.16,.84,.34,1)}
+@keyframes viewIn{from{opacity:0;transform:translateY(26px) scale(.992);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+
+.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.4em;text-transform:uppercase;
+  color:var(--qblue);display:inline-flex;align-items:center;gap:10px;margin-bottom:22px}
+html[data-lang="zh"] .eyebrow{letter-spacing:.22em}
+.eyebrow::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--qblue))}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--pcyan);box-shadow:0 0 10px var(--pcyan);
+  animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+h1.title{font-family:var(--font-display);font-weight:700;line-height:1.02;letter-spacing:-.02em;
+  font-size:clamp(40px,8.2vw,108px);margin-bottom:8px}
+html[data-lang="zh"] h1.title{font-family:var(--font-cn-serif);font-weight:700;letter-spacing:.02em;line-height:1.1}
+.title .grad{background:linear-gradient(110deg,var(--ewhite) 10%,var(--pcyan) 45%,var(--npurple) 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 30px rgba(0,212,255,.25))}
+.section-h{font-family:var(--font-display);font-weight:600;font-size:clamp(28px,4.6vw,52px);
+  letter-spacing:-.01em;line-height:1.06;margin-bottom:14px}
+html[data-lang="zh"] .section-h{font-family:var(--font-cn-serif)}
+.lede{font-size:clamp(15px,1.7vw,20px);color:var(--ink);max-width:60ch;line-height:1.65;font-weight:300}
+.kicker{font-size:clamp(15px,1.7vw,19px);color:var(--ink);max-width:64ch;line-height:1.7;font-weight:300;margin-bottom:34px}
+
+/* ---- HOME ---- */
+.hero-wrap{min-height:calc(100vh - 230px);display:flex;flex-direction:column;justify-content:center;max-width:1100px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px}
+.btn{position:relative;font-family:var(--font-mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  padding:16px 30px;border-radius:12px;cursor:pointer;border:1px solid;transition:.3s;overflow:hidden;display:inline-flex;align-items:center;gap:10px}
+html[data-lang="zh"] .btn{font-family:var(--font-cn);letter-spacing:.06em;font-size:14px}
+.btn.primary{background:linear-gradient(120deg,rgba(123,97,255,.25),rgba(0,212,255,.2));
+  border-color:rgba(0,212,255,.5);color:var(--ewhite);
+  box-shadow:0 0 26px rgba(0,212,255,.25),0 0 0 0 rgba(0,255,247,.4) inset}
+.btn.primary:hover{box-shadow:0 0 44px rgba(0,212,255,.55),0 0 30px rgba(123,97,255,.4) inset;transform:translateY(-2px)}
+.btn.ghost{background:rgba(255,255,255,.02);border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{color:var(--ewhite);border-color:rgba(0,255,247,.4);box-shadow:0 0 24px rgba(0,255,247,.18)}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transition:.6s}
+.btn:hover::after{left:130%}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:52px}
+.stat{min-width:120px}
+.stat b{font-family:var(--font-brand);font-weight:700;font-size:30px;color:var(--ewhite);
+  display:block;text-shadow:0 0 18px rgba(0,212,255,.4)}
+.stat span{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-dim)}
+html[data-lang="zh"] .stat span{font-family:var(--font-cn);letter-spacing:.06em}
+
+/* ---- glass panels / grids ---- */
+.grid{display:grid;gap:20px;margin-top:46px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.panel{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:16px;
+  padding:26px;backdrop-filter:blur(10px);overflow:hidden;transition:.4s;
+  box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.panel::before{content:"";position:absolute;inset:0;border-radius:16px;padding:1px;
+  background:linear-gradient(135deg,rgba(0,212,255,.4),transparent 40%,transparent 60%,rgba(123,97,255,.4));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;opacity:.5;transition:.4s;pointer-events:none}
+.panel:hover{transform:translateY(-6px);border-color:rgba(0,255,247,.3);
+  box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 40px rgba(0,212,255,.12)}
+.panel:hover::before{opacity:1}
+.panel .corner{position:absolute;top:10px;right:12px;font-family:var(--font-mono);font-size:9px;
+  letter-spacing:.2em;color:var(--ink-dim)}
+.panel h3{font-family:var(--font-display);font-weight:600;font-size:21px;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+html[data-lang="zh"] .panel h3{font-family:var(--font-cn);font-weight:700}
+.panel p{font-size:14.5px;color:var(--ink);line-height:1.65;font-weight:300}
+.panel .ico{width:34px;height:34px;flex:0 0 auto}
+.tag{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--pcyan);border:1px solid rgba(0,255,247,.3);
+  border-radius:20px;padding:3px 10px;margin-top:14px;margin-right:6px;background:rgba(0,255,247,.05)}
+html[data-lang="zh"] .tag{font-family:var(--font-cn);letter-spacing:.04em}
+
+/* ---- ABOUT timeline ---- */
+.timeline{margin-top:54px;position:relative;padding-left:6px}
+.tl-line{position:absolute;left:30px;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,transparent,var(--npurple),var(--qblue),var(--pcyan),transparent)}
+.era{position:relative;padding:0 0 38px 78px;opacity:.35;transition:.5s}
+.era.show{opacity:1}
+.era .node{position:absolute;left:21px;top:4px;width:20px;height:20px;border-radius:50%;
+  background:var(--space);border:2px solid var(--qblue);box-shadow:0 0 0 4px rgba(0,212,255,.1);transition:.5s}
+.era.show .node{box-shadow:0 0 0 4px rgba(0,255,247,.18),0 0 22px var(--pcyan);background:var(--pcyan)}
+.era .yr{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;color:var(--qblue);text-transform:uppercase}
+.era h4{font-family:var(--font-display);font-weight:600;font-size:clamp(20px,2.6vw,28px);margin:4px 0 6px}
+html[data-lang="zh"] .era h4{font-family:var(--font-cn-serif);font-weight:700}
+.era p{color:var(--ink);font-size:14.5px;max-width:60ch;font-weight:300;line-height:1.6}
+
+/* ---- ecosystem / community canvases ---- */
+.viz-frame{position:relative;margin-top:46px;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  background:rgba(3,6,16,.5);height:min(60vh,520px)}
+.viz-frame canvas{display:block;width:100%;height:100%}
+.viz-tag{position:absolute;top:14px;left:16px;font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;
+  color:var(--ink-dim);text-transform:uppercase;z-index:2}
+.viz-legend{position:absolute;bottom:14px;left:16px;display:flex;gap:16px;flex-wrap:wrap;z-index:2;
+  font-family:var(--font-mono);font-size:10.5px;color:var(--ink)}
+.viz-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+
+/* ---- privacy shields ---- */
+.shield-row{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:46px}
+.shield{position:relative;background:var(--glass-2);border:1px solid rgba(43,230,168,.18);border-radius:16px;
+  padding:24px;overflow:hidden;transition:.4s}
+.shield:hover{border-color:rgba(43,230,168,.5);box-shadow:0 0 40px rgba(43,230,168,.14);transform:translateY(-5px)}
+.shield .lvl{font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;color:var(--emerald);text-transform:uppercase}
+.shield h4{font-family:var(--font-display);font-weight:600;font-size:19px;margin:8px 0}
+html[data-lang="zh"] .shield h4{font-family:var(--font-cn);font-weight:700}
+.shield p{font-size:13.5px;color:var(--ink);font-weight:300;line-height:1.6}
+.shield .meter{height:4px;border-radius:4px;background:rgba(255,255,255,.07);margin-top:16px;overflow:hidden}
+.shield .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--emerald),var(--pcyan));
+  box-shadow:0 0 12px var(--emerald);border-radius:4px}
+
+/* ---- community stats ---- */
+.civ-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin-top:46px}
+.civ{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center;position:relative;overflow:hidden}
+.civ b{font-family:var(--font-brand);font-weight:700;font-size:clamp(26px,4vw,38px);
+  background:linear-gradient(120deg,var(--pcyan),var(--npurple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.civ span{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-dim);margin-top:6px}
+html[data-lang="zh"] .civ span{font-family:var(--font-cn);letter-spacing:.04em}
+
+/* ---- contact terminal ---- */
+.terminal{margin-top:46px;max-width:760px;background:rgba(3,7,18,.72);border:1px solid var(--line);
+  border-radius:16px;overflow:hidden;backdrop-filter:blur(10px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.term-bar{display:flex;align-items:center;gap:8px;padding:12px 18px;border-bottom:1px solid var(--line);
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;color:var(--ink-dim);background:rgba(0,0,0,.3)}
+.term-bar .dotc{width:9px;height:9px;border-radius:50%}
+.term-body{padding:26px}
+.field{margin-bottom:20px}
+.field label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--qblue);margin-bottom:8px}
+html[data-lang="zh"] .field label{font-family:var(--font-cn);letter-spacing:.06em}
+.field input,.field textarea{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:10px;
+  padding:13px 15px;color:var(--ewhite);font-family:var(--font-mono);font-size:14px;transition:.3s;resize:vertical}
+html[data-lang="zh"] .field input,html[data-lang="zh"] .field textarea{font-family:var(--font-cn)}
+.field input:focus,.field textarea:focus{outline:none;border-color:rgba(0,255,247,.5);box-shadow:0 0 22px rgba(0,255,247,.16)}
+.transmit{width:100%;justify-content:center}
+.term-out{font-family:var(--font-mono);font-size:12.5px;color:var(--emerald);margin-top:18px;min-height:20px;letter-spacing:.06em}
+
+/* ---- quote / closing ---- */
+.creed{margin-top:70px;text-align:center;max-width:900px;margin-left:auto;margin-right:auto}
+.creed p{font-family:var(--font-display);font-weight:300;font-size:clamp(22px,3.4vw,40px);line-height:1.3;
+  background:linear-gradient(110deg,var(--ewhite),var(--qblue),var(--npurple));-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-lang="zh"] .creed p{font-family:var(--font-cn-serif);font-weight:700}
+
+footer.fhud{position:relative;z-index:10;border-top:1px solid var(--line);margin-top:0;
+  padding:26px clamp(18px,5vw,80px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+  font-family:var(--font-mono);font-size:10.5px;letter-spacing:.16em;color:var(--ink-dim);text-transform:uppercase;
+  background:linear-gradient(0deg,rgba(2,4,10,.9),transparent)}
+footer.fhud a{color:var(--qblue);text-decoration:none}
+html[data-lang="zh"] footer.fhud{font-family:var(--font-cn);letter-spacing:.04em}
+
+/* ---- HUD corner deco ---- */
+.hud-corner{position:fixed;z-index:70;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.22em;
+  color:var(--ink-dim);pointer-events:none}
+.hc-bl{left:18px;bottom:16px}
+.hc-br{right:18px;bottom:16px;text-align:right}
+@media(max-width:880px){.hud-corner{display:none}}
+
+/* responsive nav */
+@media(max-width:1020px){
+  nav.warp-nav{position:fixed;top:0;right:0;height:100vh;width:min(300px,82vw);flex-direction:column;
+    justify-content:center;align-items:flex-start;gap:6px;padding:90px 30px;z-index:85;
+    background:linear-gradient(135deg,rgba(4,8,20,.97),rgba(8,4,24,.97));backdrop-filter:blur(16px);
+    border-left:1px solid var(--line);transform:translateX(100%);transition:.5s cubic-bezier(.16,.84,.34,1)}
+  nav.warp-nav.open{transform:none}
+  nav.warp-nav button{width:100%;text-align:left;font-size:14px;padding:12px 14px}
+  .menu-btn{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;
+    border:1px solid var(--line);background:rgba(0,212,255,.06);cursor:pointer;flex-direction:column;gap:4px}
+  .menu-btn span{width:18px;height:1.6px;background:var(--qblue);transition:.3s;display:block;box-shadow:0 0 6px var(--qblue)}
+  .menu-btn.x span:nth-child(1){transform:translateY(5.6px) rotate(45deg)}
+  .menu-btn.x span:nth-child(2){opacity:0}
+  .menu-btn.x span:nth-child(3){transform:translateY(-5.6px) rotate(-45deg)}
+}
+@media(max-width:520px){
+  .brand .name{font-size:14px}
+  .view{padding-top:96px}
+  .hero-stats{gap:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;transition-duration:.08s!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <canvas id="loadcanvas"></canvas>
+  <div class="loader-core">
+    <div class="loader-glyph">AEON</div>
+    <div class="loader-sub">初始化星际界面 · INITIALIZING</div>
+  </div>
+  <div class="loader-bar"><i></i></div>
+  <div class="loader-status" id="loadStatus">CALIBRATING WORMHOLE RELAY…</div>
+</div>
+
+<!-- ===== CANVAS LAYERS ===== -->
+<canvas id="cosmos"></canvas>
+<canvas id="warp"></canvas>
+<div class="vignette"></div>
+<div class="scanlines"></div>
+
+<!-- ===== COMMAND BAR ===== -->
+<header class="hud">
+  <div class="brand" data-go="home" title="AEON">
+    <div class="mark">
+      <svg viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="13" fill="none" stroke="#00D4FF" stroke-width="1.4"/>
+        <ellipse cx="20" cy="20" rx="13" ry="5" fill="none" stroke="#00FFF7" stroke-width="0.8" opacity="0.6"/>
+        <ellipse cx="20" cy="20" rx="5" ry="13" fill="none" stroke="#7B61FF" stroke-width="0.8" opacity="0.6"/>
+        <circle cx="20" cy="20" r="3.6" fill="#7B61FF"/>
+        <circle cx="33" cy="20" r="1.6" fill="#00FFF7"/>
+      </svg>
+    </div>
+    <div class="name">AEON<small>纪元 · CONTINUUM</small></div>
+  </div>
+
+  <nav class="warp-nav" id="nav">
+    <button data-go="home"><span class="en">Home</span><span class="zh">主页</span></button>
+    <button data-go="about"><span class="en">Origin</span><span class="zh">起源</span></button>
+    <button data-go="technology"><span class="en">Technology</span><span class="zh">技术</span></button>
+    <button data-go="product"><span class="en">Artifacts</span><span class="zh">造物</span></button>
+    <button data-go="ecosystem"><span class="en">Ecosystem</span><span class="zh">生态</span></button>
+    <button data-go="privacy"><span class="en">Privacy</span><span class="zh">隐私</span></button>
+    <button data-go="community"><span class="en">Citizens</span><span class="zh">公民</span></button>
+    <button data-go="contact"><span class="en">Transmit</span><span class="zh">传输</span></button>
+  </nav>
+
+  <div class="hud-right">
+    <div class="lang-toggle">
+      <button id="langEn" class="on" data-lang="en">EN</button>
+      <button id="langZh" data-lang="zh">中</button>
+    </div>
+    <div class="menu-btn" id="menuBtn"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HOME ===================== -->
+  <section class="view active" id="home" data-scene="home">
+    <div class="hero-wrap">
+      <div class="eyebrow"><span class="dot"></span><span class="en">Transmission 0001 · Interstellar Era</span><span class="zh">传输 0001 · 星际纪元</span></div>
+      <h1 class="title">
+        <span class="grad en">The Future Has<br>Already Begun</span>
+        <span class="grad zh">未来<br>已经开始</span>
+      </h1>
+      <p class="kicker" style="margin-top:18px">
+        <span class="en">Building the next civilization of intelligence, privacy, technology, and interstellar connectivity. This is not a website. It is a portal — an interface used by humanity's first interstellar civilization.</span>
+        <span class="zh">构建下一个文明：智能、隐私、技术与星际互联。这不是一个网站，而是一扇门户——人类首个星际文明所使用的操作界面。</span>
+      </p>
+      <div class="hero-cta">
+        <button class="btn primary" data-go="about"><span class="en">Enter the Continuum ▸</span><span class="zh">进入连续体 ▸</span></button>
+        <button class="btn ghost" data-go="technology"><span class="en">◇ Explore the Archive</span><span class="zh">◇ 探索档案</span></button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b data-count="9">0</b><span class="en">Ages Mapped</span><span class="zh">已绘文明纪元</span></div>
+        <div class="stat"><b>∞</b><span class="en">Parallel Branches</span><span class="zh">平行分支</span></div>
+        <div class="stat"><b data-count="100" data-suffix="%">0</b><span class="en">Sovereign</span><span class="zh">完全自主</span></div>
+        <div class="stat"><b data-count="42" data-suffix=" ly">0</b><span class="en">Relay Reach</span><span class="zh">中继覆盖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT / ORIGIN ===================== -->
+  <section class="view" id="about" data-scene="about">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Archive · Lineage</span><span class="zh">档案 · 谱系</span></div>
+    <h1 class="title"><span class="grad en">The Story of Humanity's<br>Next Evolution</span><span class="grad zh">人类下一次<br>进化的故事</span></h1>
+    <p class="lede" style="margin-top:18px"><span class="en">Nine ages. One arc. From the first fire to the first galaxy we govern — every era a threshold we chose to cross.</span><span class="zh">九个纪元，一条弧线。从第一束火光，到第一个由我们治理的星系——每一个时代，都是我们选择跨越的门槛。</span></p>
+
+    <div class="timeline">
+      <div class="tl-line"></div>
+      <!-- eras injected by JS -->
+    </div>
+
+    <div class="creed">
+      <p class="en">"We are not building products. We are building the infrastructure of the next civilization."</p>
+      <p class="zh">「我们并非在打造产品，而是在构建下一个文明的基础设施。」</p>
+    </div>
+  </section>
+
+  <!-- ===================== TECHNOLOGY ===================== -->
+  <section class="view" id="technology" data-scene="technology">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Classified · Future Intelligence</span><span class="zh">机密 · 未来情报</span></div>
+    <h1 class="section-h"><span class="en">Technology From the Future</span><span class="zh">来自未来的技术</span></h1>
+    <p class="lede"><span class="en">Holographic blueprints from the AEON archive. Each system is a layer of the civilizational stack — decrypted for your inspection.</span><span class="zh">来自 AEON 档案的全息蓝图。每一套系统都是文明技术栈中的一层——已为你的检视而解密。</span></p>
+    <div class="grid g2" id="techGrid"></div>
+  </section>
+
+  <!-- ===================== PRODUCT / ARTIFACTS ===================== -->
+  <section class="view" id="product" data-scene="product">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Artifacts · Showcase</span><span class="zh">造物 · 陈列</span></div>
+    <h1 class="section-h"><span class="en">Instruments of a New Civilization</span><span class="zh">新文明的器物</span></h1>
+    <p class="lede"><span class="en">Each artifact feels like a piece of advanced alien technology — yet every one was built by human hands reaching forward in time.</span><span class="zh">每一件造物都仿佛是先进的外星科技——但它们无一不是由向时间前方伸出的人类之手所打造。</span></p>
+    <div class="grid g3" id="prodGrid"></div>
+  </section>
+
+  <!-- ===================== ECOSYSTEM ===================== -->
+  <section class="view" id="ecosystem" data-scene="ecosystem">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Ecosystem · Living Galaxy</span><span class="zh">生态 · 活体星系</span></div>
+    <h1 class="section-h"><span class="en">A Living Digital Galaxy</span><span class="zh">一个活着的数字星系</span></h1>
+    <p class="lede"><span class="en">Every product is a planet. Every service, a star system. Every citizen, a node in a galactic network — and the connections animate in real time.</span><span class="zh">每个产品都是一颗行星，每项服务都是一个恒星系，每位公民都是银河网络中的一个节点——而这些连接，正实时流动。</span></p>
+    <div class="viz-frame">
+      <div class="viz-tag">// REALTIME · GALACTIC TOPOLOGY</div>
+      <canvas id="ecoCanvas"></canvas>
+      <div class="viz-legend">
+        <span><i style="background:#00D4FF"></i><span class="en">Worlds</span><span class="zh">世界</span></span>
+        <span><i style="background:#7B61FF"></i><span class="en">Systems</span><span class="zh">星系</span></span>
+        <span><i style="background:#2BE6A8"></i><span class="en">Citizens</span><span class="zh">公民</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRIVACY ===================== -->
+  <section class="view" id="privacy" data-scene="privacy">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Defense · Sovereignty Core</span><span class="zh">防御 · 主权核心</span></div>
+    <h1 class="section-h"><span class="en">Privacy Is a Law of Physics Here</span><span class="zh">在这里，隐私是一条物理定律</span></h1>
+    <p class="lede"><span class="en">Step inside the cyber-defense center. Your data is shielded by cryptography centuries ahead of today's standards — encrypted channels, quantum shields, and sovereignty by design.</span><span class="zh">步入这座网络防御中枢。你的数据由领先当今数百年的密码学守护——加密信道、量子护盾，以及与生俱来的主权。</span></p>
+    <div class="shield-row" id="shieldRow"></div>
+    <div class="creed">
+      <p class="en">"Privacy should be a fundamental law of the digital universe."</p>
+      <p class="zh">「隐私，理应是数字宇宙的一条基本法则。」</p>
+    </div>
+  </section>
+
+  <!-- ===================== COMMUNITY / CITIZENS ===================== -->
+  <section class="view" id="community" data-scene="community">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Civilization · Citizens</span><span class="zh">文明 · 公民</span></div>
+    <h1 class="section-h"><span class="en">Not Users. Citizens of the Future.</span><span class="zh">不是用户，而是未来的公民。</span></h1>
+    <p class="lede"><span class="en">Across the network, a civilization breathes — collaborative intelligence growing node by node, arc by arc, lighting up worlds in real time.</span><span class="zh">在网络之上，一个文明正在呼吸——协作智能逐节点、逐弧线地生长，实时点亮一个又一个世界。</span></p>
+    <div class="viz-frame" style="height:min(56vh,460px)">
+      <div class="viz-tag">// GLOBAL ACTIVITY · LIVE</div>
+      <canvas id="globeCanvas"></canvas>
+    </div>
+    <div class="civ-stats" id="civStats"></div>
+  </section>
+
+  <!-- ===================== CONTACT / TRANSMIT ===================== -->
+  <section class="view" id="contact" data-scene="contact">
+    <div class="eyebrow"><span class="dot"></span><span class="en">Uplink · Deep-Space Comms</span><span class="zh">上行链路 · 深空通讯</span></div>
+    <h1 class="section-h"><span class="en">Transmit a Signal</span><span class="zh">发送一束信号</span></h1>
+    <p class="lede"><span class="en">This is not a contact form. It is a communication terminal — your message crosses the galaxy at the speed of intention.</span><span class="zh">这不是一张联系表单，而是一座通讯终端——你的讯息将以意念的速度穿越银河。</span></p>
+
+    <div class="terminal">
+      <div class="term-bar">
+        <span class="dotc" style="background:#FF5DA2"></span>
+        <span class="dotc" style="background:#FFC857"></span>
+        <span class="dotc" style="background:#2BE6A8"></span>
+        <span style="margin-left:8px">AEON://comms/uplink — <span class="en">channel open</span><span class="zh">信道开启</span></span>
+      </div>
+      <div class="term-body">
+        <div class="field">
+          <label><span class="en">Caller Signature</span><span class="zh">呼号 / 署名</span></label>
+          <input id="cName" data-ph-en="your designation…" data-ph-zh="你的代号…">
+        </div>
+        <div class="field">
+          <label><span class="en">Return Frequency</span><span class="zh">回讯频率（邮箱）</span></label>
+          <input id="cMail" data-ph-en="name@coordinates.io" data-ph-zh="name@coordinates.io">
+        </div>
+        <div class="field">
+          <label><span class="en">Message Payload</span><span class="zh">讯息载荷</span></label>
+          <textarea id="cMsg" rows="4" data-ph-en="encode your transmission…" data-ph-zh="编写你的传输内容…"></textarea>
+        </div>
+        <button class="btn primary transmit" id="transmitBtn"><span class="en">▲ Transmit Across the Galaxy</span><span class="zh">▲ 向银河发送</span></button>
+        <div class="term-out" id="termOut"></div>
+      </div>
+    </div>
+
+    <div class="creed">
+      <p class="en">"The future belongs to those who build it."</p>
+      <p class="zh">「未来，属于那些亲手建造它的人。」</p>
+    </div>
+  </section>
+
+  <footer class="fhud">
+    <div><span class="en">AEON · 纪元 — a fictional civilization, dreamed in the present.</span><span class="zh">AEON · 纪元 — 一个虚构的文明，在当下被梦见。</span></div>
+    <div><span class="en">Part of the</span><span class="zh">隶属于</span> <a href="https://psyverse.fun" target="_blank" rel="noopener">Psyverse</a> · <span id="clock"></span></div>
+  </footer>
+</main>
+
+<div class="hud-corner hc-bl">LAT 00.000 · LON 00.000<br>SECTOR · ORION-ARM</div>
+<div class="hud-corner hc-br">SYS NOMINAL ◇ ◇ ◇<br>AEON OS v5.00</div>
+
+<script>
+/* ====================================================================
+   AEON · 纪元 — single-file immersive interface
+   ==================================================================== */
+"use strict";
+
+/* ---------- color helpers (no fragile string ops) ---------- */
+function rgba(r,g,b,a){ return "rgba("+(r|0)+","+(g|0)+","+(b|0)+","+a+")"; }
+var COL = {
+  qblue:[0,212,255], npurple:[123,97,255], pcyan:[0,255,247],
+  white:[245,248,255], gold:[255,200,87], pink:[255,93,162],
+  emerald:[43,230,168], hyper:[58,123,255]
+};
+function clamp(v,a,b){ return v<a?a:(v>b?b:v); }
+var TAU = Math.PI*2;
+var prefersReduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- bilingual content data ---------- */
+var ERAS = [
+  ["≈ 50,000 BCE","Ancient Civilization","远古文明","The first symbol scratched in ochre. Fire, language, myth — the spark that made minds aware of minds.","赭石上刻下第一个符号。火、语言与神话——让心灵意识到心灵的那一点星火。"],
+  ["1760","Industrial Age","工业时代","Steam and steel multiply muscle. For the first time, machines carry the weight of empires.","蒸汽与钢铁放大了肌肉之力。机器第一次,扛起了帝国的重量。"],
+  ["1947","Information Age","信息时代","The transistor opens the gates. Knowledge becomes a current, flowing faster than any river.","晶体管开启了闸门。知识化为电流,流动得比任何河流都快。"],
+  ["2012","AI Age","人工智能时代","Networks learn to see, to speak, to dream in vectors. Intelligence is no longer only ours.","网络学会了观看、言说,并以向量做梦。智能,不再为人类所独有。"],
+  ["2031","AGI Age","通用人工智能时代","One mind, every domain. General intelligence becomes a collaborator that never sleeps.","一种心智,通晓万域。通用智能成为永不入眠的协作者。"],
+  ["2048","ASI Age","超级智能时代","Cognition beyond the human ceiling. We learn to align, to govern, to grow alongside it.","超越人类上限的认知。我们学会与之对齐、共治、并肩生长。"],
+  ["2110","Interplanetary Age","行星际时代","Cities on Mars, harbors on Europa. The cradle is no longer a single pale blue dot.","火星上的城市,木卫二上的港湾。摇篮,不再是那一颗苍白蓝点。"],
+  ["2390","Interstellar Age","星际时代","Wormhole relays braid the nearby stars. Light-years fold into footsteps.","虫洞中继编织起邻近的群星。光年,折叠成一步之遥。"],
+  ["2700+","Galactic Age","银河时代","A Dyson architecture cradles a sun. A civilization measured not in nations, but in stars.","戴森结构怀抱起一颗恒星。一个文明的尺度,不再以国家计,而以星辰计。"]
+];
+
+var TECH = [
+  ["⬡","Quantum Substrate","量子基底","Coherent qubit lattices hold a billion superposed states — the bedrock on which every higher system computes.","相干量子比特晶格维系着十亿个叠加态——一切上层系统赖以运算的基岩。",["Qubits","Coherence","Lattice"]],
+  ["◈","Neural Lattice","神经晶格","A planet-scale model that reasons, remembers and dreams. Aligned, auditable, and sovereign by construction.","一个行星尺度的模型,会推理、会记忆、会做梦。与生俱来地对齐、可审计、自主。",["Reasoning","Alignment","Memory"]],
+  ["✶","Cryptographic Mesh","密码学网格","Zero-knowledge proofs wrap every byte. Truth is verifiable without ever being exposed.","零知识证明包裹每一个字节。真相无需暴露,即可被验证。",["ZK-Proofs","Sovereignty","Trust"]],
+  ["◎","Wormhole Relay","虫洞中继","Folded spacetime corridors carry signal between stars with near-zero latency.","折叠的时空走廊在星辰之间传递信号,延迟近乎为零。",["Spacetime","Relay","42 ly"]],
+  ["❖","Dyson Architecture","戴森架构","A swarm cradling a star, harvesting a civilization's energy budget for ten million years.","环抱恒星的集群,为文明收割长达千万年的能量预算。",["Energy","Megastructure","Kardashev II"]],
+  ["⟁","Continuum Engine","连续体引擎","The kernel that binds it all — scheduling minds, matter and meaning across parallel branches.","绑定一切的内核——在平行分支之间调度心智、物质与意义。",["Kernel","Parallelism","Causality"]]
+];
+
+var PRODUCTS = [
+  ["Mindbridge","心桥","A neural interface that lets thought move between minds without language as a tax.","一种神经接口,让思想在心灵间流转,而无需以语言为代价。"],
+  ["Halo Cipher","光环密钥","A wearable sovereignty core — your identity, encrypted and yours alone, everywhere you go.","一枚可穿戴的主权核心——你的身份,被加密,且无论身在何处都只属于你。"],
+  ["Stargate Node","星门节点","A pocket relay that opens a folded corridor to any registered world.","一台口袋中继,可向任何已注册的世界打开一条折叠走廊。"],
+  ["Aurora Loom","极光织机","Procedural world-engine that weaves entire habitable simulations from a single seed.","程序化的世界引擎,以一粒种子织出整个宜居的模拟世界。"],
+  ["Oracle Shard","神谕碎晶","A handheld fragment of the Neural Lattice — counsel from a civilization's collected mind.","掌中的神经晶格碎片——来自整个文明集体心智的谘询。"],
+  ["Eternity Vault","永恒之库","Quantum-sealed cold storage where memory outlives the stars that lit it.","量子封存的冷库,记忆在此长存,比点亮它的恒星更为久远。"]
+];
+
+var SHIELDS = [
+  ["LAYER 01","Encrypted Channels","加密信道","Every transmission travels inside a one-time quantum tunnel. Intercept it, and it collapses to noise.","每一次传输都行进于一次性的量子隧道之中。一旦截获,它便坍缩为噪声。",96],
+  ["LAYER 02","Quantum Shields","量子护盾","Entanglement-locked barriers that detect observation itself — surveillance becomes physically impossible.","纠缠锁定的屏障,能察觉「观测」本身——监视在物理上即不可能。",99],
+  ["LAYER 03","Zero-Knowledge Identity","零知识身份","Prove who you are without revealing what you are. Sovereignty, mathematically guaranteed.","证明你是谁,而不泄露你是什么。主权,由数学保证。",94],
+  ["LAYER 04","Self-Sovereign Vault","自主主权库","Your data lives only where you decree. No platform, no broker, no exception.","你的数据只栖居于你所裁定之处。没有平台,没有中间商,没有例外。",100]
+];
+
+var CIVSTATS = [
+  ["8.4B","Citizens Online","在线公民"],
+  ["1,204","Worlds Linked","已连世界"],
+  ["97.3%","Consensus","共识度"],
+  ["42 ly","Network Span","网络跨度"],
+  ["∞","Parallel Forks","平行分叉"],
+  ["0","Breaches","入侵记录"]
+];
+
+/* ---------- language ---------- */
+var lang = "en";
+function setLang(l){
+  lang = l;
+  document.documentElement.setAttribute("data-lang", l);
+  document.getElementById("langEn").classList.toggle("on", l==="en");
+  document.getElementById("langZh").classList.toggle("on", l==="zh");
+  document.querySelectorAll("[data-ph-en]").forEach(function(el){
+    el.setAttribute("placeholder", el.getAttribute("data-ph-"+l));
+  });
+}
+document.getElementById("langEn").addEventListener("click", function(){ setLang("en"); });
+document.getElementById("langZh").addEventListener("click", function(){ setLang("zh"); });
+
+/* ---------- build dynamic DOM ---------- */
+function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+function bil(en, zh){ return '<span class="en">'+en+'</span><span class="zh">'+zh+'</span>'; }
+
+// eras
+(function(){
+  var tl = document.querySelector("#about .timeline");
+  ERAS.forEach(function(e){
+    var era = el("div","era");
+    era.innerHTML = '<span class="node"></span>'+
+      '<div class="yr">'+e[0]+'</div>'+
+      '<h4>'+bil(e[1],e[2])+'</h4>'+
+      '<p>'+bil(e[3],e[4])+'</p>';
+    tl.appendChild(era);
+  });
+})();
+
+// tech cards
+(function(){
+  var g = document.getElementById("techGrid");
+  TECH.forEach(function(t,i){
+    var p = el("div","panel");
+    var tags = t[5].map(function(x){ return '<span class="tag">'+x+'</span>'; }).join("");
+    p.innerHTML = '<div class="corner">SYS·'+String(i+1).padStart(2,"0")+'</div>'+
+      '<h3><span class="ico" style="font-size:26px;color:#00FFF7;text-shadow:0 0 16px #00D4FF">'+t[0]+'</span>'+bil(t[1],t[2])+'</h3>'+
+      '<p>'+bil(t[3],t[4])+'</p><div>'+tags+'</div>';
+    g.appendChild(p);
+  });
+})();
+
+// product cards
+(function(){
+  var g = document.getElementById("prodGrid");
+  var glyphs=["◍","◈","◉","❂","◆","⬢"];
+  PRODUCTS.forEach(function(pr,i){
+    var p = el("div","panel");
+    p.innerHTML = '<div class="corner">ART·'+String(i+1).padStart(2,"0")+'</div>'+
+      '<div style="font-size:40px;margin-bottom:14px;color:#7B61FF;text-shadow:0 0 22px rgba(123,97,255,.7)">'+glyphs[i]+'</div>'+
+      '<h3>'+bil(pr[0],pr[1])+'</h3>'+
+      '<p>'+bil(pr[2],pr[3])+'</p>'+
+      '<span class="tag">'+bil("Artifact","造物")+'</span><span class="tag">'+bil("Field-Ready","可部署")+'</span>';
+    g.appendChild(p);
+  });
+})();
+
+// shields
+(function(){
+  var g = document.getElementById("shieldRow");
+  SHIELDS.forEach(function(s){
+    var d = el("div","shield");
+    d.innerHTML = '<div class="lvl">'+s[0]+'</div>'+
+      '<h4>'+bil(s[1],s[2])+'</h4>'+
+      '<p>'+bil(s[3],s[4])+'</p>'+
+      '<div class="meter"><i style="width:'+s[5]+'%"></i></div>'+
+      '<div style="font-family:var(--font-mono);font-size:10px;color:var(--emerald);margin-top:8px;letter-spacing:.14em">INTEGRITY '+s[5]+'%</div>';
+    g.appendChild(d);
+  });
+})();
+
+// civ stats
+(function(){
+  var g = document.getElementById("civStats");
+  CIVSTATS.forEach(function(c){
+    var d = el("div","civ");
+    d.innerHTML = '<b>'+c[0]+'</b><span>'+bil(c[1],c[2])+'</span>';
+    g.appendChild(d);
+  });
+})();
+
+/* ====================================================================
+   COSMOS BACKGROUND — scene manager
+   ==================================================================== */
+var canvas = document.getElementById("cosmos");
+var ctx = canvas.getContext("2d");
+var W=0, H=0, DPR=Math.min(window.devicePixelRatio||1, 2);
+var stars=[], nebula=[];
+var currentScene = "home";
+var t0 = 0;
+
+function resize(){
+  W = window.innerWidth; H = window.innerHeight;
+  canvas.width = W*DPR; canvas.height = H*DPR;
+  canvas.style.width = W+"px"; canvas.style.height = H+"px";
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  buildField();
+}
+function buildField(){
+  stars = [];
+  var n = Math.min(260, Math.floor(W*H/7000));
+  for(var i=0;i<n;i++){
+    stars.push({ x:Math.random()*W, y:Math.random()*H, z:Math.random(),
+      r:Math.random()*1.4+0.2, tw:Math.random()*TAU, ts:Math.random()*0.04+0.01 });
+  }
+  nebula = [];
+  var palette=[COL.npurple,COL.qblue,COL.pink,COL.hyper];
+  for(var j=0;j<5;j++){
+    var c = palette[j%palette.length];
+    nebula.push({ x:Math.random()*W, y:Math.random()*H, r:Math.random()*340+220,
+      c:c, ph:Math.random()*TAU, sp:Math.random()*0.0004+0.0001 });
+  }
+}
+
+/* shared base: starfield + nebula */
+function drawBase(time, drift){
+  // nebula clouds
+  for(var i=0;i<nebula.length;i++){
+    var nb = nebula[i];
+    var pulse = 0.10 + Math.sin(time*0.0006 + nb.ph)*0.05;
+    var gx = nb.x + Math.cos(time*nb.sp)*60*drift;
+    var gy = nb.y + Math.sin(time*nb.sp*1.3)*40*drift;
+    var g = ctx.createRadialGradient(gx,gy,0,gx,gy,nb.r);
+    g.addColorStop(0, rgba(nb.c[0],nb.c[1],nb.c[2], clamp(pulse,0,0.5)));
+    g.addColorStop(1, rgba(nb.c[0],nb.c[1],nb.c[2], 0));
+    ctx.fillStyle = g;
+    ctx.fillRect(gx-nb.r, gy-nb.r, nb.r*2, nb.r*2);
+  }
+  // stars
+  for(var s=0;s<stars.length;s++){
+    var st = stars[s];
+    st.tw += st.ts;
+    var a = 0.4 + Math.sin(st.tw)*0.4 + 0.2;
+    var size = st.r*(0.6+st.z);
+    ctx.globalAlpha = clamp(a,0,1);
+    ctx.fillStyle = st.z>0.7 ? rgba(0,255,247,1) : (st.z>0.4? rgba(200,225,255,1):rgba(140,170,230,1));
+    ctx.fillRect(st.x, st.y, size, size);
+    // slow parallax drift
+    st.x += st.z*0.06*drift;
+    if(st.x>W) st.x=0;
+  }
+  ctx.globalAlpha = 1;
+}
+
+/* ---- scene: HOME — galaxy + wormhole ---- */
+function sceneHome(time){
+  var cx=W*0.72, cy=H*0.42;
+  // wormhole vortex top-left
+  var wx=W*0.24, wy=H*0.34;
+  ctx.save();
+  ctx.translate(wx,wy);
+  ctx.rotate(time*0.00018);
+  for(var ring=0; ring<26; ring++){
+    var rr = ring*9 + (time*0.02 % 9);
+    var a = clamp(0.5 - ring*0.02, 0, 0.5);
+    ctx.beginPath();
+    ctx.strokeStyle = rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2], a*0.5);
+    ctx.lineWidth = 1;
+    ctx.ellipse(0,0, rr, rr*0.42, ring*0.4, 0, TAU);
+    ctx.stroke();
+  }
+  ctx.restore();
+  // spiral galaxy
+  ctx.save();
+  ctx.translate(cx,cy);
+  ctx.rotate(time*0.00006);
+  var arms=4, perArm=120;
+  for(var a2=0;a2<arms;a2++){
+    for(var k=0;k<perArm;k++){
+      var t = k/perArm;
+      var ang = a2*(TAU/arms) + t*5.2;
+      var rad = t*Math.min(W,H)*0.28;
+      var px = Math.cos(ang)*rad;
+      var py = Math.sin(ang)*rad*0.5;
+      var c = t<0.3?COL.white:(t<0.6?COL.qblue:COL.npurple);
+      ctx.globalAlpha = clamp((1-t)*0.7,0.04,0.7);
+      ctx.fillStyle = rgba(c[0],c[1],c[2],1);
+      var ps = (1-t)*2+0.4;
+      ctx.fillRect(px,py,ps,ps);
+    }
+  }
+  // core glow
+  var cg = ctx.createRadialGradient(0,0,0,0,0,90);
+  cg.addColorStop(0, rgba(255,255,255,0.9));
+  cg.addColorStop(0.3, rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2],0.5));
+  cg.addColorStop(1, rgba(COL.npurple[0],COL.npurple[1],COL.npurple[2],0));
+  ctx.globalAlpha=1; ctx.fillStyle=cg;
+  ctx.beginPath(); ctx.arc(0,0,90,0,TAU); ctx.fill();
+  ctx.restore();
+  ctx.globalAlpha=1;
+}
+
+/* ---- scene: ABOUT — time tunnel ---- */
+function sceneAbout(time){
+  var cx=W*0.5, cy=H*0.5;
+  ctx.save();
+  ctx.translate(cx,cy);
+  for(var i=0;i<40;i++){
+    var p = (i/40 + (time*0.00012 % (1/40))) ;
+    var z = ((i/40) + (time*0.00007)) % 1;
+    var rad = Math.pow(z,2)*Math.max(W,H)*0.9 + 20;
+    var a = clamp((1-z)*0.5,0,0.5);
+    ctx.beginPath();
+    var c = i%2? COL.qblue:COL.npurple;
+    ctx.strokeStyle = rgba(c[0],c[1],c[2], a*0.4);
+    ctx.lineWidth = 1.2;
+    ctx.rotate(0.04);
+    ctx.arc(0,0, rad, 0, TAU);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+/* ---- scene: TECHNOLOGY — quantum circuit grid ---- */
+var qnodes=null;
+function sceneTech(time){
+  if(!qnodes){
+    qnodes=[]; var cols=10, rows=7;
+    for(var i=0;i<cols;i++)for(var j=0;j<rows;j++){
+      qnodes.push({gx:i/(cols-1), gy:j/(rows-1), ph:Math.random()*TAU});
+    }
+  }
+  var pad=W*0.08;
+  ctx.save();
+  ctx.lineWidth=1;
+  for(var i=0;i<qnodes.length;i++){
+    var n=qnodes[i];
+    var x=pad+n.gx*(W-2*pad), y=H*0.18+n.gy*(H*0.64);
+    // links to right & down neighbours
+    var pulse = (Math.sin(time*0.001+n.ph)+1)/2;
+    ctx.strokeStyle = rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2], 0.06+pulse*0.08);
+    if((i+7)<qnodes.length){ var d=qnodes[i+7]; ctx.beginPath(); ctx.moveTo(x,y);
+      ctx.lineTo(pad+d.gx*(W-2*pad), H*0.18+d.gy*(H*0.64)); ctx.stroke(); }
+    if(((i+1)%7)!==0 && i+1<qnodes.length){ var d2=qnodes[i+1]; ctx.beginPath(); ctx.moveTo(x,y);
+      ctx.lineTo(pad+d2.gx*(W-2*pad), H*0.18+d2.gy*(H*0.64)); ctx.stroke(); }
+    // node
+    var glow=0.3+pulse*0.7;
+    ctx.fillStyle = rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2], glow*0.5);
+    ctx.beginPath(); ctx.arc(x,y,2+pulse*2,0,TAU); ctx.fill();
+  }
+  // travelling data packets
+  for(var p=0;p<14;p++){
+    var tt=(time*0.0002 + p/14)%1;
+    var row=(p%7)/6;
+    var px=pad+tt*(W-2*pad), py=H*0.18+row*(H*0.64);
+    ctx.fillStyle=rgba(COL.gold[0],COL.gold[1],COL.gold[2],0.8);
+    ctx.fillRect(px,py-1,6,2);
+  }
+  ctx.restore();
+}
+
+/* ---- scene: PRODUCT — orbiting holographic rings ---- */
+function sceneProduct(time){
+  var cx=W*0.5, cy=H*0.46;
+  ctx.save(); ctx.translate(cx,cy);
+  for(var r=0;r<5;r++){
+    ctx.save();
+    ctx.rotate(time*0.0002*(r%2?1:-1) + r);
+    var rad = 120+r*70;
+    ctx.strokeStyle = rgba(COL.npurple[0],COL.npurple[1],COL.npurple[2], 0.10);
+    ctx.lineWidth=1; ctx.beginPath();
+    ctx.ellipse(0,0,rad,rad*0.32,0,0,TAU); ctx.stroke();
+    // orbiting shard
+    var sx=Math.cos(time*0.0006*(r+1))*rad;
+    var sy=Math.sin(time*0.0006*(r+1))*rad*0.32;
+    ctx.fillStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2],0.6);
+    ctx.save(); ctx.translate(sx,sy); ctx.rotate(time*0.001);
+    ctx.fillRect(-3,-3,6,6); ctx.restore();
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+/* ---- scene: PRIVACY — hex shield + cipher rain ---- */
+var rainCols=null;
+function scenePrivacy(time){
+  // cipher rain
+  if(!rainCols){ rainCols=[]; var cn=Math.floor(W/28);
+    for(var i=0;i<cn;i++) rainCols.push({y:Math.random()*H, sp:Math.random()*1.5+0.6, x:i*28+8}); }
+  ctx.save();
+  ctx.font="13px 'JetBrains Mono', monospace";
+  var glyphs="01░▚▞◆◇⬡✶ΨΦΣ";
+  for(var i=0;i<rainCols.length;i++){
+    var c=rainCols[i];
+    for(var k=0;k<6;k++){
+      var yy=c.y - k*20;
+      var a = clamp(0.5 - k*0.08,0,0.5);
+      ctx.fillStyle = k===0? rgba(COL.emerald[0],COL.emerald[1],COL.emerald[2],0.8): rgba(COL.emerald[0],COL.emerald[1],COL.emerald[2],a*0.5);
+      var ch = glyphs[(Math.floor(c.y/20)+k+i)%glyphs.length];
+      ctx.fillText(ch, c.x, (yy%H+H)%H);
+    }
+    c.y += c.sp*(prefersReduce?0:1.4);
+    if(c.y>H+40) c.y=-20;
+  }
+  // central hex shield pulse
+  var cx=W*0.5, cy=H*0.42;
+  var pulse=(Math.sin(time*0.0015)+1)/2;
+  for(var ring=0;ring<3;ring++){
+    var rad=120+ring*70 + pulse*20;
+    ctx.beginPath();
+    ctx.strokeStyle=rgba(COL.emerald[0],COL.emerald[1],COL.emerald[2], (0.2-ring*0.05));
+    ctx.lineWidth=1.4;
+    for(var s=0;s<=6;s++){
+      var ang=s/6*TAU + time*0.0001;
+      var px=cx+Math.cos(ang)*rad, py=cy+Math.sin(ang)*rad;
+      if(s===0)ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    }
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+/* ---- scene: ECOSYSTEM/COMMUNITY share fallback (subtle) ---- */
+function sceneNetwork(time){
+  // gentle drifting connection lines as ambience
+  var cx=W*0.5, cy=H*0.5;
+  ctx.save();
+  ctx.globalAlpha=0.5;
+  for(var i=0;i<18;i++){
+    var ang=i/18*TAU + time*0.00005;
+    var r1=80, r2=Math.min(W,H)*0.4;
+    ctx.beginPath();
+    ctx.strokeStyle=rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2],0.04);
+    ctx.moveTo(cx+Math.cos(ang)*r1, cy+Math.sin(ang)*r1);
+    ctx.lineTo(cx+Math.cos(ang)*r2, cy+Math.sin(ang)*r2*0.7);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+/* ---- scene: CONTACT — expanding signal rings ---- */
+function sceneContact(time){
+  var cx=W*0.5, cy=H*0.42;
+  ctx.save();
+  for(var i=0;i<6;i++){
+    var t = (time*0.0004 + i/6)%1;
+    var rad = t*Math.max(W,H)*0.55;
+    var a = clamp((1-t)*0.4,0,0.4);
+    ctx.beginPath();
+    ctx.strokeStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2],a);
+    ctx.lineWidth=1.4;
+    ctx.arc(cx,cy,rad,0,TAU); ctx.stroke();
+  }
+  // beam
+  ctx.strokeStyle=rgba(COL.gold[0],COL.gold[1],COL.gold[2],0.25+0.2*Math.sin(time*0.004));
+  ctx.lineWidth=2;
+  ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+Math.cos(-0.5)*W, cy+Math.sin(-0.5)*W); ctx.stroke();
+  ctx.fillStyle=rgba(COL.gold[0],COL.gold[1],COL.gold[2],0.9);
+  ctx.beginPath(); ctx.arc(cx,cy,4,0,TAU); ctx.fill();
+  ctx.restore();
+}
+
+var SCENES = { home:sceneHome, about:sceneAbout, technology:sceneTech,
+  product:sceneProduct, ecosystem:sceneNetwork, privacy:scenePrivacy,
+  community:sceneNetwork, contact:sceneContact };
+var DRIFT = { home:1, about:0.4, technology:0.3, product:0.6, ecosystem:0.8, privacy:0.4, community:0.8, contact:0.5 };
+
+function loop(time){
+  ctx.fillStyle = rgba(2,4,10, 1);
+  ctx.fillRect(0,0,W,H);
+  drawBase(time, DRIFT[currentScene]||0.5);
+  var fn = SCENES[currentScene];
+  if(fn) fn(time);
+  requestAnimationFrame(loop);
+}
+
+/* ====================================================================
+   ECOSYSTEM interactive canvas (network graph)
+   ==================================================================== */
+function initEco(){
+  var c=document.getElementById("ecoCanvas"); if(!c||c._init) return; c._init=true;
+  var x=c.getContext("2d"), w,h,dpr=Math.min(window.devicePixelRatio||1,2);
+  var nodes=[], links=[];
+  function size(){ w=c.clientWidth; h=c.clientHeight; c.width=w*dpr; c.height=h*dpr; x.setTransform(dpr,0,0,dpr,0,0); build(); }
+  function build(){
+    nodes=[]; links=[];
+    // 4 systems (purple), each with planets (blue) + citizens (emerald)
+    var sysN=5;
+    for(var s=0;s<sysN;s++){
+      var ang=s/sysN*TAU, R=Math.min(w,h)*0.30;
+      var sx=w/2+Math.cos(ang)*R, sy=h/2+Math.sin(ang)*R*0.8;
+      var si=nodes.length;
+      nodes.push({x:sx,y:sy,bx:sx,by:sy,r:8,c:COL.npurple,k:1,ph:Math.random()*TAU});
+      var pl=2+Math.floor(Math.random()*3);
+      for(var p=0;p<pl;p++){
+        var pa=Math.random()*TAU, pr=40+Math.random()*36;
+        var pi=nodes.length;
+        nodes.push({x:sx+Math.cos(pa)*pr,y:sy+Math.sin(pa)*pr,bx:sx,by:sy,r:4.5,c:COL.qblue,k:2,orb:pr,oa:pa,os:0.0004+Math.random()*0.0006,host:si,ph:Math.random()*TAU});
+        links.push([si,pi]);
+        // citizens
+        for(var u=0;u<2;u++){ var ci=nodes.length;
+          nodes.push({x:0,y:0,r:2,c:COL.emerald,k:3,orb:12+Math.random()*8,oa:Math.random()*TAU,os:0.002+Math.random()*0.002,host:pi,ph:0});
+          links.push([pi,ci]);
+        }
+      }
+      // inter-system backbone
+      if(s>0) links.push([si, 0]);
+    }
+  }
+  var mx=-999,my=-999;
+  c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;});
+  c.addEventListener("mouseleave",function(){mx=-999;my=-999;});
+  function frame(time){
+    if(currentScene!=="ecosystem"){ requestAnimationFrame(frame); return; }
+    x.clearRect(0,0,w,h);
+    // update orbits
+    for(var i=0;i<nodes.length;i++){ var n=nodes[i];
+      if(n.k===2){ var hostn=nodes[n.host]; n.oa+=n.os; n.bx=hostn.x; n.by=hostn.y;
+        n.x=hostn.x+Math.cos(n.oa)*n.orb; n.y=hostn.y+Math.sin(n.oa)*n.orb*0.7; }
+      else if(n.k===3){ var hp=nodes[n.host]; n.oa+=n.os; n.x=hp.x+Math.cos(n.oa)*n.orb; n.y=hp.y+Math.sin(n.oa)*n.orb; }
+    }
+    // links
+    for(var l=0;l<links.length;l++){ var a=nodes[links[l][0]], b=nodes[links[l][1]];
+      var pulse=(Math.sin(time*0.002+l)+1)/2;
+      x.strokeStyle=rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2],0.06+pulse*0.10);
+      x.lineWidth=0.8; x.beginPath(); x.moveTo(a.x,a.y); x.lineTo(b.x,b.y); x.stroke();
+      // travelling spark
+      var tt=(time*0.0006+l*0.13)%1;
+      x.fillStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2],0.7);
+      x.beginPath(); x.arc(a.x+(b.x-a.x)*tt, a.y+(b.y-a.y)*tt, 1.4,0,TAU); x.fill();
+    }
+    // nodes
+    for(var i2=0;i2<nodes.length;i2++){ var nn=nodes[i2];
+      var dx=nn.x-mx, dy=nn.y-my, near=(dx*dx+dy*dy)<2600;
+      var glow=near?1:0.6;
+      var g=x.createRadialGradient(nn.x,nn.y,0,nn.x,nn.y,nn.r*3);
+      g.addColorStop(0,rgba(nn.c[0],nn.c[1],nn.c[2],0.6*glow));
+      g.addColorStop(1,rgba(nn.c[0],nn.c[1],nn.c[2],0));
+      x.fillStyle=g; x.beginPath(); x.arc(nn.x,nn.y,nn.r*3,0,TAU); x.fill();
+      x.fillStyle=rgba(nn.c[0],nn.c[1],nn.c[2],near?1:0.9);
+      x.beginPath(); x.arc(nn.x,nn.y,nn.r*(near?1.3:1),0,TAU); x.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener("resize",size); size(); requestAnimationFrame(frame);
+}
+
+/* ====================================================================
+   COMMUNITY globe canvas
+   ==================================================================== */
+function initGlobe(){
+  var c=document.getElementById("globeCanvas"); if(!c||c._init) return; c._init=true;
+  var x=c.getContext("2d"), w,h,dpr=Math.min(window.devicePixelRatio||1,2);
+  var pts=[], arcs=[];
+  function size(){ w=c.clientWidth; h=c.clientHeight; c.width=w*dpr; c.height=h*dpr; x.setTransform(dpr,0,0,dpr,0,0); build(); }
+  function build(){
+    pts=[];
+    for(var i=0;i<140;i++){
+      var u=Math.random(), v=Math.random();
+      var th=u*TAU, ph=Math.acos(2*v-1);
+      pts.push({th:th, ph:ph});
+    }
+    arcs=[];
+    for(var a=0;a<10;a++) arcs.push({i:Math.floor(Math.random()*140), j:Math.floor(Math.random()*140), t:Math.random()});
+  }
+  function frame(time){
+    if(currentScene!=="community"){ requestAnimationFrame(frame); return; }
+    x.clearRect(0,0,w,h);
+    var cx=w/2, cy=h/2, R=Math.min(w,h)*0.36, rot=time*0.0002;
+    // halo
+    var hg=x.createRadialGradient(cx,cy,R*0.6,cx,cy,R*1.5);
+    hg.addColorStop(0,rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2],0.05));
+    hg.addColorStop(1,rgba(COL.qblue[0],COL.qblue[1],COL.qblue[2],0));
+    x.fillStyle=hg; x.fillRect(0,0,w,h);
+    function project(p){
+      var th=p.th+rot;
+      var px=Math.sin(p.ph)*Math.cos(th);
+      var py=Math.cos(p.ph);
+      var pz=Math.sin(p.ph)*Math.sin(th);
+      return {x:cx+px*R, y:cy+py*R, z:pz, vis:pz>-0.1};
+    }
+    // wire latitude rings
+    x.strokeStyle=rgba(COL.npurple[0],COL.npurple[1],COL.npurple[2],0.10); x.lineWidth=0.7;
+    for(var la=1;la<6;la++){ var yy=cy+(la/6-0.5)*2*R*0.96; var rr=Math.sqrt(Math.max(0,R*R-(yy-cy)*(yy-cy)));
+      x.beginPath(); x.ellipse(cx,yy,rr,rr*0.22,0,0,TAU); x.stroke(); }
+    // nodes
+    for(var i=0;i<pts.length;i++){ var pr=project(pts[i]); if(!pr.vis)continue;
+      var a=clamp((pr.z+0.2)*0.8,0.1,0.9);
+      var tw=0.6+Math.sin(time*0.003+i)*0.4;
+      x.fillStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2],a*tw);
+      x.beginPath(); x.arc(pr.x,pr.y,1.4+pr.z,0,TAU); x.fill();
+    }
+    // arcs
+    for(var k=0;k<arcs.length;k++){ var ar=arcs[k];
+      var A=project(pts[ar.i]), B=project(pts[ar.j]);
+      ar.t+=0.004; if(ar.t>1){ ar.t=0; ar.i=Math.floor(Math.random()*140); ar.j=Math.floor(Math.random()*140); }
+      if(!A.vis||!B.vis) continue;
+      var mxp=(A.x+B.x)/2, myp=(A.y+B.y)/2-60;
+      x.strokeStyle=rgba(COL.gold[0],COL.gold[1],COL.gold[2],0.25); x.lineWidth=1;
+      x.beginPath(); x.moveTo(A.x,A.y); x.quadraticCurveTo(mxp,myp,B.x,B.y); x.stroke();
+      // packet
+      var tt=ar.t, omt=1-tt;
+      var bx=omt*omt*A.x+2*omt*tt*mxp+tt*tt*B.x;
+      var by=omt*omt*A.y+2*omt*tt*myp+tt*tt*B.y;
+      x.fillStyle=rgba(255,255,255,0.95); x.beginPath(); x.arc(bx,by,2,0,TAU); x.fill();
+    }
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener("resize",size); size(); requestAnimationFrame(frame);
+}
+
+/* ====================================================================
+   WARP transition + navigation
+   ==================================================================== */
+var warp=document.getElementById("warp"), wctx=warp.getContext("2d");
+var warping=false;
+function warpResize(){ warp.width=window.innerWidth*DPR; warp.height=window.innerHeight*DPR; wctx.setTransform(DPR,0,0,DPR,0,0); }
+function doWarp(cb){
+  if(prefersReduce){ cb(); return; }
+  warping=true; warp.style.opacity="1";
+  var start=null, dur=720;
+  var lines=[];
+  for(var i=0;i<140;i++) lines.push({a:Math.random()*TAU, len:Math.random()*0.5+0.2, sp:Math.random()*0.5+0.5});
+  var cx=window.innerWidth/2, cy=window.innerHeight/2, maxR=Math.hypot(cx,cy);
+  var swapped=false;
+  function step(ts){
+    if(!start)start=ts; var p=(ts-start)/dur;
+    wctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+    wctx.fillStyle=rgba(2,4,10, clamp(p<0.5?p:1-p,0,1)*1.1);
+    wctx.fillRect(0,0,window.innerWidth,window.innerHeight);
+    var prog = p<0.5? p*2 : 1;
+    for(var i=0;i<lines.length;i++){ var ln=lines[i];
+      var r1=prog*maxR*ln.sp*0.3, r2=prog*maxR*ln.sp;
+      wctx.strokeStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2], clamp((1-Math.abs(p-0.5)*2),0,1)*0.8);
+      wctx.lineWidth=1.4;
+      wctx.beginPath();
+      wctx.moveTo(cx+Math.cos(ln.a)*r1, cy+Math.sin(ln.a)*r1);
+      wctx.lineTo(cx+Math.cos(ln.a)*r2, cy+Math.sin(ln.a)*r2);
+      wctx.stroke();
+    }
+    if(p>=0.5 && !swapped){ swapped=true; cb(); }
+    if(p<1){ requestAnimationFrame(step); }
+    else { warp.style.opacity="0"; warping=false; wctx.clearRect(0,0,window.innerWidth,window.innerHeight); }
+  }
+  requestAnimationFrame(step);
+}
+
+var views=document.querySelectorAll(".view");
+var navBtns=document.querySelectorAll("#nav button");
+function activate(id){
+  views.forEach(function(v){ v.classList.toggle("active", v.id===id); });
+  navBtns.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-go")===id); });
+  currentScene = id;
+  window.scrollTo(0,0);
+  if(id==="ecosystem") initEco();
+  if(id==="community") initGlobe();
+  if(id==="about") revealEras();
+}
+function go(id){
+  if(warping || id===currentScene){ return; }
+  doWarp(function(){ activate(id); });
+}
+document.querySelectorAll("[data-go]").forEach(function(elm){
+  elm.addEventListener("click", function(){ go(elm.getAttribute("data-go")); closeMenu(); });
+});
+
+/* mobile menu */
+var menuBtn=document.getElementById("menuBtn"), navEl=document.getElementById("nav");
+function closeMenu(){ navEl.classList.remove("open"); menuBtn.classList.remove("x"); }
+menuBtn.addEventListener("click", function(){ navEl.classList.toggle("open"); menuBtn.classList.toggle("x"); });
+
+/* reveal eras on view enter */
+function revealEras(){
+  var eras=document.querySelectorAll("#about .era");
+  eras.forEach(function(e,i){ setTimeout(function(){ e.classList.add("show"); }, prefersReduce?0:i*90); });
+}
+
+/* count-up stats */
+function countUp(){
+  document.querySelectorAll("[data-count]").forEach(function(b){
+    var target=parseInt(b.getAttribute("data-count"),10), suf=b.getAttribute("data-suffix")||"";
+    var n=0, step=Math.max(1,Math.floor(target/40));
+    var iv=setInterval(function(){ n+=step; if(n>=target){n=target;clearInterval(iv);} b.textContent=n+suf; }, 28);
+  });
+}
+
+/* contact transmit */
+document.getElementById("transmitBtn").addEventListener("click", function(){
+  var out=document.getElementById("termOut");
+  var name=document.getElementById("cName").value.trim()||"ANON";
+  var seq=["▸ ENCODING PAYLOAD…","▸ FOLDING SPACETIME…","▸ OPENING RELAY 42 LY…","▸ SIGNAL LOCKED · "+name.toUpperCase(),
+           "✦ "+ (lang==="zh"? "传输完成。回讯将穿越星海抵达你处。" : "TRANSMISSION COMPLETE. A reply will cross the stars to you.")];
+  var i=0; out.textContent="";
+  var iv=setInterval(function(){ out.textContent=seq[i]; i++; if(i>=seq.length) clearInterval(iv); }, prefersReduce?1:520);
+});
+
+/* clock */
+function tick(){
+  var d=new Date();
+  var s=String(d.getUTCHours()).padStart(2,"0")+":"+String(d.getUTCMinutes()).padStart(2,"0")+":"+String(d.getUTCSeconds()).padStart(2,"0");
+  var c=document.getElementById("clock"); if(c) c.textContent="UTC "+s;
+}
+setInterval(tick,1000); tick();
+
+/* ---------- loader animation ---------- */
+(function(){
+  var lc=document.getElementById("loadcanvas"); if(!lc) return;
+  var x=lc.getContext("2d"), w,h, dots=[];
+  function sz(){ w=lc.width=window.innerWidth; h=lc.height=window.innerHeight;
+    dots=[]; for(var i=0;i<200;i++) dots.push({a:Math.random()*TAU,r:Math.random()*Math.max(w,h),sp:Math.random()*8+2}); }
+  sz();
+  var run=true;
+  function f(){ if(!run)return; x.fillStyle="rgba(2,4,10,0.3)"; x.fillRect(0,0,w,h);
+    var cx=w/2,cy=h/2;
+    for(var i=0;i<dots.length;i++){ var d=dots[i]; d.r+=d.sp; if(d.r>Math.max(w,h)){d.r=0;d.a=Math.random()*TAU;}
+      var px=cx+Math.cos(d.a)*d.r, py=cy+Math.sin(d.a)*d.r;
+      var px2=cx+Math.cos(d.a)*(d.r-d.sp*3), py2=cy+Math.sin(d.a)*(d.r-d.sp*3);
+      x.strokeStyle=rgba(COL.pcyan[0],COL.pcyan[1],COL.pcyan[2], clamp(d.r/Math.max(w,h),0,0.8));
+      x.lineWidth=1.2; x.beginPath(); x.moveTo(px2,py2); x.lineTo(px,py); x.stroke();
+    }
+    requestAnimationFrame(f);
+  }
+  f();
+  // status text
+  var msgs=["CALIBRATING WORMHOLE RELAY…","SYNCING NEURAL LATTICE…","VERIFYING ZK IDENTITY…","SPOOLING DYSON ARRAY…","CONTINUUM ONLINE ✦"];
+  var mi=0, ms=document.getElementById("loadStatus");
+  var mv=setInterval(function(){ mi++; if(mi<msgs.length) ms.textContent=msgs[mi]; }, 460);
+  window.addEventListener("load", function(){ setTimeout(finish, 2300); });
+  // safety fallback
+  setTimeout(finish, 3400);
+  var done=false;
+  function finish(){ if(done)return; done=true; clearInterval(mv); run=false;
+    document.getElementById("loader").classList.add("gone");
+    countUp(); revealEras();
+  }
+})();
+
+/* ---------- boot ---------- */
+window.addEventListener("resize", function(){ resize(); warpResize(); });
+resize(); warpResize();
+requestAnimationFrame(loop);
+setLang("en");
+
+/* keyboard: arrow nav between views */
+var order=["home","about","technology","product","ecosystem","privacy","community","contact"];
+document.addEventListener("keydown", function(e){
+  var idx=order.indexOf(currentScene);
+  if(e.key==="ArrowRight" && idx<order.length-1) go(order[idx+1]);
+  if(e.key==="ArrowLeft" && idx>0) go(order[idx-1]);
+});
+</script>
+
+<!-- Analytics -->
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+</body>
+</html>
